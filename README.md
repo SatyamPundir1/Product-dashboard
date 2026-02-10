@@ -82,3 +82,6 @@ Skills demonstrated:
 .KPI design
 .Time-series analysis
 .Business storytelling
+
+9.Screenshot
+show what dashboard looks like-(https://github.com/SatyamPundir1/Product-dashboard/blob/main/ProductAnalysis.png)
